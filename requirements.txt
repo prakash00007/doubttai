@@ -3,3 +3,7 @@ groq==1.6.0
 
 fastapi==0.141.1
 uvicorn==0.52.4
+python-dotenv
+sentence-transformers
+pinecone
+langchain-text-splitters
